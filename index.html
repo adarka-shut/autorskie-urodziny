@@ -117,6 +117,12 @@ nav a:hover{color:var(--violet)}
 .price-main ul{margin:0;padding-left:20px}
 .price-main .small{margin-top:16px;font-size:16px;opacity:.92}
 .price-ink{background:var(--ink)}
+.gal-h{font-size:24px;margin-top:44px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.gallery figcaption{font-size:15px;color:var(--muted);margin-top:8px}
+@media (max-width:640px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.gallery figcaption{font-size:14px}}
 .price-note{margin-top:22px;font-size:16px;color:var(--muted);max-width:820px}
 .amount.dark{font-family:'Nunito',sans-serif;font-weight:900;font-size:34px;line-height:1.1;margin:10px 0 14px;color:var(--violet)}
 
@@ -324,6 +330,15 @@ footer{padding:28px 0 44px;text-align:center;color:var(--muted);font-size:15px;b
       <li><span class="time">1:25–1:45</span><div><h3>Wielki Pokaz</h3><p>Modele wychodzą na wybieg, a reporterzy robią zdjęcia do okładek.</p></div></li>
       <li><span class="time">1:45–2:00</span><div><h3>Premiera gazety</h3><p>Reporterzy pokazują gazetę, a wszyscy dostają certyfikaty redakcji.</p></div></li>
     </ol>
+    <h3 class="gal-h">Tak było na pierwszym Wydaniu Specjalnym</h3>
+    <div class="gallery">
+      <figure><img src="zdjecia/wydanie-kolegium.jpg" alt="Kolegium redakcyjne: wywiad z solenizantką" width="959" height="1400" loading="lazy"><figcaption>Kolegium redakcyjne: wywiad z solenizantką</figcaption></figure>
+      <figure><img src="zdjecia/wydanie-salon.jpg" alt="Salon fryzur" width="1097" height="1400" loading="lazy"><figcaption>Salon fryzur</figcaption></figure>
+      <figure><img src="zdjecia/wydanie-warkocz.jpg" alt="Warkocz z kolorowym kanekalonem" width="1054" height="1400" loading="lazy"><figcaption>Warkocz z kolorowym kanekalonem</figcaption></figure>
+      <figure><img src="zdjecia/wydanie-pracownia.jpg" alt="Pracownia mody z gazet" width="1010" height="1400" loading="lazy"><figcaption>Pracownia mody z gazet</figcaption></figure>
+      <figure><img src="zdjecia/wydanie-redakcja.jpg" alt="Redakcja: gazeta o solenizantce" width="923" height="1400" loading="lazy"><figcaption>Redakcja: gazeta o solenizantce</figcaption></figure>
+      <figure><img src="zdjecia/wydanie-pokaz.jpg" alt="Wielki Pokaz" width="920" height="1400" loading="lazy"><figcaption>Wielki Pokaz</figcaption></figure>
+    </div>
     </div>
   </div>
 </section>
